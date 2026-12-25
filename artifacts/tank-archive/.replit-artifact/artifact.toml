@@ -1,0 +1,28 @@
+kind = "web"
+previewPath = "/"
+title = "Танковый архив"
+description = "Русскоязычный цифровой музейный архив бронетехники: исторические карточки машин, каталог с поиском и фильтрами, проверяемые источники и атрибутированные изображения."
+version = "1.0.0"
+id = "artifacts/tank-archive"
+router = "path"
+
+[[services]]
+name = "web"
+paths = [ "/" ]
+localPort = 18774
+
+[services.development]
+run = "pnpm --filter @workspace/tank-archive run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/tank-archive", "run", "build" ]
+serve = "static"
+publicDir = "artifacts/tank-archive/dist/public"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "18774"
+BASE_PATH = "/"
