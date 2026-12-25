@@ -3,10 +3,14 @@ import type { Photo } from '@/data/tanks';
 
 // Внешние адреса Wikimedia должны использоваться напрямую; BASE_URL нужен
 // только для локальных файлов, размещённых внутри GitHub Pages.
-export const photoUrl = (photo: Photo) =>
-  (photo.file.startsWith("http://") || photo.file.startsWith("https://"))
-    ? photo.file
-    : `${import.meta.env.BASE_URL}${photo.file}`;
+export const photoUrl = (photo: Photo) => {
+  if (photo.file.startsWith("http://") || photo.file.startsWith("https://")) {
+    // Wikimedia отдаёт уменьшенную копию вместо полного оригинала.
+    const separator = photo.file.includes("?") ? "&" : "?";
+    return `${photo.file}${separator}width=960`;
+  }
+  return `${import.meta.env.BASE_URL}${photo.file}`;
+};
 
 export function PhotoPlaceholder() {
   return (
@@ -28,10 +32,25 @@ interface PlateProps {
 /** Снимок целиком, в собственных пропорциях. */
 export function Plate({ photo, eager = false, decorative = false }: PlateProps) {
   const [failed, setFailed] = useState(false);
+  const [revealed, setRevealed] = useState(false);
   const src = photoUrl(photo);
   const loading = eager ? 'eager' : 'lazy';
   return (
-    <div className="plate" style={{ aspectRatio: `${photo.width} / ${photo.height}` }}>
+    <div
+      className="plate"
+      data-revealed={revealed || undefined}
+      role="button"
+      tabIndex={0}
+      aria-label={revealed ? "Вернуть тонировку фотографии" : "Снять тонировку фотографии"}
+      onClick={() => setRevealed((value) => !value)}
+      onKeyDown={(event) => {
+        if (event.key === "Enter" || event.key === " ") {
+          event.preventDefault();
+          setRevealed((value) => !value);
+        }
+      }}
+      style={{ aspectRatio: `${photo.width} / ${photo.height}` }}
+    >
       {failed ? (
         <PhotoPlaceholder />
       ) : (
