@@ -139,7 +139,7 @@ export const tanks: Tank[] = [
       }
     ],
     "photo": {
-      "file": "photos/t-34-85.jpg",
+      "file": "https://commons.wikimedia.org/wiki/Special:FilePath/T-34-85_Tank_at_the_Imperial_War_Museum.jpg",
       "width": 1280,
       "height": 854,
       "caption": "Т-34-85 в Имперском военном музее, Лондон.",
@@ -283,7 +283,7 @@ export const tanks: Tank[] = [
       }
     ],
     "photo": {
-      "file": "photos/panzer-iv-h.jpg",
+      "file": "https://commons.wikimedia.org/wiki/Special:FilePath/Panzerkampfwagen_IV_Ausf_H.jpg",
       "width": 1280,
       "height": 691,
       "caption": "Panzer IV Ausf. H в танковом музее в Туне, Швейцария.",
@@ -400,7 +400,7 @@ export const tanks: Tank[] = [
       }
     ],
     "photo": {
-      "file": "photos/m4a3e8.jpg",
+      "file": "https://commons.wikimedia.org/wiki/Special:FilePath/M4A3E8.JPG",
       "width": 1280,
       "height": 856,
       "caption": "M4A3E8 в музее Паттона, Форт-Нокс, 2003 год.",
@@ -545,7 +545,7 @@ export const tanks: Tank[] = [
       }
     ],
     "photo": {
-      "file": "photos/churchill-vii.jpg",
+      "file": "https://commons.wikimedia.org/wiki/Special:FilePath/A22F_Churchill_VII_%E2%80%98T173250%E2%80%99_-_IWM_Duxford.jpg",
       "width": 1280,
       "height": 853,
       "caption": "Churchill VII (T173250) в Имперском военном музее, Даксфорд.",
@@ -662,7 +662,7 @@ export const tanks: Tank[] = [
       }
     ],
     "photo": {
-      "file": "photos/centurion-mk3.jpg",
+      "file": "https://commons.wikimedia.org/wiki/Special:FilePath/Centurion_Mk_3_front-left_2017_Bovington.jpg",
       "width": 1280,
       "height": 853,
       "caption": "Centurion Mk 3 в танковом музее в Бовингтоне.",
@@ -797,7 +797,7 @@ export const tanks: Tank[] = [
       }
     ],
     "photo": {
-      "file": "photos/is-2.jpg",
+      "file": "https://commons.wikimedia.org/wiki/Special:FilePath/IS2_Dresden_1.jpg",
       "width": 1280,
       "height": 1143,
       "caption": "ИС-2 в Военно-историческом музее бундесвера, Дрезден.",
@@ -905,7 +905,7 @@ export const tanks: Tank[] = [
       }
     ],
     "photo": {
-      "file": "photos/t-55a.jpg",
+      "file": "https://commons.wikimedia.org/wiki/Special:FilePath/T-55A_%E2%80%93_Kubinka_Tank_Museum_(37944773772).jpg",
       "width": 1280,
       "height": 853,
       "caption": "Т-55А в танковом музее в Кубинке.",
@@ -1022,7 +1022,7 @@ export const tanks: Tank[] = [
       }
     ],
     "photo": {
-      "file": "photos/leopard-1a5.jpg",
+      "file": "https://commons.wikimedia.org/wiki/Special:FilePath/Leopard_1A5.jpg",
       "width": 1280,
       "height": 840,
       "caption": "Leopard 1A5 на военно-историческом дне в Уффенхайме, 2015 год.",
@@ -1148,7 +1148,7 @@ export const tanks: Tank[] = [
       }
     ],
     "photo": {
-      "file": "photos/m1a1.jpg",
+      "file": "https://commons.wikimedia.org/wiki/Special:FilePath/Front_left%2C_M1A1%2C_AHM%2C_2024-04-28.jpg",
       "width": 1280,
       "height": 960,
       "caption": "M1A1 в Американском музее наследия (American Heritage Museum), 2024 год.",
@@ -1265,7 +1265,7 @@ export const tanks: Tank[] = [
       }
     ],
     "photo": {
-      "file": "photos/t-72b.jpg",
+      "file": "https://commons.wikimedia.org/wiki/Special:FilePath/Victory_Day_in_Kaliningrad_2017-05-09_43.jpg",
       "width": 1280,
       "height": 853,
       "caption": "Танки Т-72Б на параде Победы в Калининграде, 2017 год.",
