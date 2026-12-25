@@ -1,7 +1,10 @@
 import { useState } from 'react';
 import type { Photo } from '@/data/tanks';
 
-export const photoUrl = (photo: Photo) => `${import.meta.env.BASE_URL}${photo.file}`;
+// Внешние адреса Wikimedia должны использоваться напрямую; BASE_URL нужен
+// только для локальных файлов, размещённых внутри GitHub Pages.
+export const photoUrl = (photo: Photo) =>
+  /^https?:\\/\\//i.test(photo.file) ? photo.file : `${import.meta.env.BASE_URL}${photo.file}`;
 
 export function PhotoPlaceholder() {
   return (
