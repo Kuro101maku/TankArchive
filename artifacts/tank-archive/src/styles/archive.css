@@ -126,7 +126,8 @@
 }
 
 .mono-paper { height: 100%; background: hsl(46 20% 88%); isolation: isolate; animation: develop 1.8s 0.15s ease-out backwards; }
-.mono-paper img, .plate-mono img { mix-blend-mode: multiply; filter: grayscale(1) contrast(1.12) brightness(1.06); }
+.mono-paper img { mix-blend-mode: multiply; filter: grayscale(1) contrast(1.12) brightness(1.06); }
+.plate-mono img { filter: grayscale(1) sepia(0.22) contrast(1.12) brightness(1.04); mix-blend-mode: normal; }
 .mono-paper img { width: 100%; height: 100%; object-fit: cover; }
 .loupe-print { position: relative; background: var(--paper-deep); touch-action: pan-y; }
 @media (hover: hover) { .loupe-print { cursor: none; } }
@@ -145,6 +146,10 @@
 .plate-layers > img, .plate-mono { position: absolute; inset: 0; width: 100%; height: 100%; }
 .plate img { width: 100%; height: 100%; object-fit: cover; }
 .plate-mono { background: hsl(46 20% 88%); isolation: isolate; transition: opacity 0.8s ease; }
+@media (hover: none), (pointer: coarse) {
+  .plate { cursor: pointer; }
+  .plate[data-revealed] .plate-mono { opacity: 0; }
+}
 .placeholder { position: absolute; inset: 0; display: grid; place-items: center; background: var(--paper-deep); color: var(--ink-soft); }
 .placeholder svg { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0.3; }
 .placeholder span { position: relative; padding: 0.4rem 0.8rem; background: var(--paper-deep); font-size: 0.875rem; text-align: center; }
